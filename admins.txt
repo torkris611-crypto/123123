@@ -1,0 +1,17 @@
+{
+  "admin": {
+    "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "is_superadmin": true,
+    "total_commission": 44.461600000000004
+  },
+  "kris": {
+    "password_hash": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+    "is_superadmin": false,
+    "created_by": "admin"
+  },
+  "rhbc": {
+    "password_hash": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+    "is_superadmin": false,
+    "created_by": "admin"
+  }
+}
